@@ -47,6 +47,8 @@ $users=$getusers->fetchAll();
         echo "<td>" . $user['id'] . "</td>";
         echo "<td>" . $user['username'] . "</td>";
         echo "<td>" . $user['password'] . "</td>";
+        echo "<td><a href='edit.php?id=" . $user['id'] . "'>Edit</a>";
+        echo "<td><a href='delete.php?id=" . $user['id'] ."'onclick='return confirm(\"delete this user?\")'>Delete</a><td>";
         echo "</tr>";
     }
 
@@ -57,8 +59,8 @@ $users=$getusers->fetchAll();
 <br>
 <a href="indeks.php"> add users</a>
 
-
-
+<!-- \ na lejon me lidh me javascript qe me marr dmth si js-->
+<!--?id rregull i shkrum qe e merr id po se din ku e merr-->
 
 </body>
 </html>

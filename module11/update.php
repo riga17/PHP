@@ -8,7 +8,7 @@ if(isset($_POST['update'])){
     $password=$_POST['password'];
     $password=password_hash("12345678",PASSWORD_DEFAULT);
 
-    $sql="update user set username=:username,password=:password where id=:id";
+    $sql="update users set username=:username,password=:password where id=:id";
 
     $sqlQuery=$conn ->prepare($sql);
     $sqlQuery->bindParam(':id',$id);
